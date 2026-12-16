@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FDFBF7;
+    color: #1F1D1A;
+  }
+
+  body {
+    font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.7;
+    background-image: radial-gradient(rgba(140, 90, 60, 0.04) 1px, transparent 0);
+    background-size: 28px 28px;
+  }
+}
+
+.placeholder-highlight {
+  background-color: rgba(181, 132, 99, 0.16);
+  color: #7A4424;
+  padding: 0.05rem 0.35rem;
+  border-radius: 0.25rem;
+  border-bottom: 1px dashed rgba(140, 90, 60, 0.55);
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm 14mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #1A1A1A !important;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .placeholder-highlight {
+    background: transparent !important;
+    border-bottom: none !important;
+    color: inherit !important;
+    padding: 0 !important;
+  }
+}
