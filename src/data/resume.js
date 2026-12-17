@@ -103,7 +103,7 @@ export const resumeData = {
       bullets: [
         {
           label: '需求与策划',
-          text: '围绕[作品主题，如校园文化/科技科普]进行受众分析与脚本设计，制定分镜头方案与制作排期。',
+          text: '围绕亲情进行受众分析与脚本设计，制定分镜头方案与制作排期。',
         },
         {
           label: '制作与交付',
@@ -134,7 +134,6 @@ export const resumeData = {
     },
     {
       organization: '学生自律委员会 · 宿管部副部长',
-      period: '[任职起止时间]',
       tags: ['团队管理', '量化考核', '数据汇总', '跨部门协同'],
       bullets: [
         {
