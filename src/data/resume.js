@@ -5,16 +5,16 @@ export const resumeData = {
     role: 'Java / Python 开发实习生',
     phone: '17750107527',
     email: 'suxin815@gmail.com',
-    github: '[github.com/yourname（如有）]',
+    github: '[github.com/suxin815-rgb]',
     location: '福建·厦门',
-    availability: '[随时到岗 / X月X日到岗]',
-    duration: '[每周出勤X天，可持续X个月]',
+    availability: '[随时到岗]',
+    duration: '[上5休2]',
   },
 
   education: {
     school: '集美大学诚毅学院',
     major: '软件工程（本科）',
-    period: '[2023.09 - 2027.06（按实际年份修改）]',
+    period: '[2025.09 - 2029.06]',
     gpa: '专业前 10%，连续担任班级学习委员',
     courses: [
       '数据结构与算法',
@@ -63,19 +63,16 @@ export const resumeData = {
       title: '全国软件和信息技术专业人才大赛（蓝桥杯）Python程序设计',
       level: '福建赛区三等奖',
       tier: 'provincial',
-      year: '[获奖年份]',
     },
     {
       title: 'iCAN大学生创新创业大赛（爱奇艺短视频创新制作赛项）',
       level: '省级一等奖',
       tier: 'highlight',
-      year: '[获奖年份]',
     },
     {
       title: '大学生数学竞赛',
       level: '校级三等奖',
       tier: 'campus',
-      year: '[获奖年份]',
     },
   ],
 
@@ -83,7 +80,6 @@ export const resumeData = {
     {
       title: '[课程设计/个人项目名称，例如：基于 Python / Java 的XX管理系统]',
       role: '核心开发者',
-      period: '[起止时间]',
       tags: ['Java', 'Spring Boot', 'Python', 'Flask / Django', 'MySQL', 'RESTful API', '用户认证', 'CRUD'],
       bullets: [
         {
@@ -103,7 +99,6 @@ export const resumeData = {
     {
       title: 'iCAN大学生创新创业大赛 · 爱奇艺短视频创新制作专项',
       role: '核心主创（或队长）',
-      period: '[起止时间]',
       tags: ['需求策划', '分镜脚本', 'Premiere / 剪映', '视觉包装', '团队统筹', '省级一等奖'],
       bullets: [
         {
@@ -125,16 +120,15 @@ export const resumeData = {
   leadership: [
     {
       organization: '集美大学诚毅学院 · 班级团支部书记 & 学习委员',
-      period: '[任职起止时间]',
       tags: ['活动策划', '组织协调', '学风建设', '师生沟通'],
       bullets: [
         {
           label: '统筹组织',
-          text: '策划并落地 [X] 场主题团日及班级集体活动，独立完成方案撰写、人员分工与现场协调，提升班级凝聚力。',
+          text: '策划并落地主题团日及班级集体活动，独立完成方案撰写、人员分工与现场协调，提升班级凝聚力。',
         },
         {
           label: '学业与沟通',
-          text: '作为师生沟通枢纽，高效负责全班 [XX] 名同学的课程通知、作业收发、考务传达及学习资料归档，组织考前互助交流，助力班级整体学风建设。',
+          text: '作为师生沟通枢纽，高效负责全班同学的课程通知、作业收发、考务传达及学习资料归档，组织考前互助交流，助力班级整体学风建设。',
         },
       ],
     },
@@ -145,7 +139,7 @@ export const resumeData = {
       bullets: [
         {
           label: '规范执行',
-          text: '协助部长统筹 [X] 栋宿舍楼（约 [XXX] 间寝室）的日常安全与卫生检查，制定排班表与量化考核标准，保障工作有序推进。',
+          text: '协助部长日常安全与卫生检查，制定排班表与量化考核标准，保障工作有序推进。',
         },
         {
           label: '协同反馈',
